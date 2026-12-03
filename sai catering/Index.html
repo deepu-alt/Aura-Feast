@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b30">
+  <meta name="description" content="Thoughtfully crafted Indian catering for weddings, celebrations and gatherings. Build your menu and request an estimate.">
+  <title>Aura Feast | Where taste meets tradition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Made with care, served with warmth <span>✦</span> Now accepting event enquiries</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="AURA FEAST">
+      <span class="brand-mark">A<span>✳</span></span><span class="brand-name">AURA FEAST<small>INDIAN CATERING</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#menu" class="nav-link">Our menu</a>
+      <a href="#builder" class="nav-link">Build your menu</a>
+      <a href="#packages" class="nav-link">Packages</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#builder" class="nav-cta">Plan your event <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">Taste the Tradition.</p>
+        <h1>Gather around<br><em>something beautiful.</em></h1>
+        <p class="hero-copy">Where Tradition Meets Taste in Every Little Detail.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#builder">Build your catering menu <span>↗</span></a>
+          <a class="text-link light-link" href="#menu">Explore the menu <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> GOOD FOOD. GOOD COMPANY. GREAT MEMORIES.</div>
+      </div>
+      <div class="hero-stamp"><span>FRESHLY</span><b>PREPARED</b><span>WITH LOVE ✳</span></div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="intro-image image-frame"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=85" alt="Beautifully arranged catering table"></div>
+      <div class="intro-copy">
+        <p class="eyebrow">WELCOME TO AURA FEAST</p>
+        <h2>Every occasion<br>deserves a <em>feast.</em></h2>
+        <p class="body-copy">We believe the best celebrations happen around a table. Our team brings together vibrant Indian flavours, thoughtful presentation and warm, dependable service — so you can be right where you belong: with your guests.</p>
+        <div class="signature">A little tradition. A little magic. <span>✳</span></div>
+        <a class="text-link" href="#contact">Get to know us <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="occasion-band">
+      <div><span class="eyebrow light">WE CATER TO YOUR MOMENTS</span><h2>Big days. Little gatherings.<br><em>All worth celebrating.</em></h2></div>
+      <div class="occasion-list"><span>Weddings</span><span>Engagements</span><span>Birthdays</span><span>Housewarmings</span><span>Corporate events</span><span>Family gatherings</span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">A MENU FULL OF POSSIBILITIES</p><h2>Explore our <em>menu.</em></h2></div>
+        <p class="body-copy heading-copy">Familiar favourites, festive specials and delicious little surprises. Pick what feels right for your celebration.</p>
+      </div>
+      <div class="menu-tabs" id="menuTabs">
+        <button class="menu-tab selected" data-category="All">All dishes</button>
+        <button class="menu-tab" data-category="Starters">Starters</button>
+        <button class="menu-tab" data-category="Biryani">Biryani</button>
+        <button class="menu-tab" data-category="Main course">Main course</button>
+        <button class="menu-tab" data-category="Indian breads">Indian breads</button>
+        <button class="menu-tab" data-category="Rice & pulao">Rice & pulao</button>
+        <button class="menu-tab" data-category="Desserts">Desserts</button>
+        <button class="menu-tab" data-category="Beverages">Beverages</button>
+      </div>
+      <div class="dish-grid" id="dishGrid"></div>
+      <div class="center-action"><a class="btn btn-outline" href="#builder">Create your own menu <span>↗</span></a></div>
+    </section>
+
+    <section class="builder-section" id="builder">
+      <div class="builder-top section-pad">
+        <div><p class="eyebrow light">YOUR CELEBRATION, YOUR MENU</p><h2>Let's build your<br><em>perfect feast.</em></h2><p class="builder-sub">A few details, a few favourite dishes, and we'll put together an estimate for you.</p></div>
+        <div class="builder-progress"><span>YOUR EVENT PLANNER</span><div class="progress-track"><i></i></div><small>Personalise every delicious detail</small></div>
+      </div>
+      <div class="builder-layout">
+        <div class="builder-form">
+          <div class="step-block">
+            <div class="step-title"><span>01</span><div><h3>What's the occasion?</h3><p>Tell us what we're celebrating.</p></div></div>
+            <div class="event-options" id="eventOptions">
+              <button class="event-option selected" data-event="Wedding"><span>♡</span>Wedding</button>
+              <button class="event-option" data-event="Engagement"><span>✧</span>Engagement</button>
+              <button class="event-option" data-event="Birthday"><span>✺</span>Birthday</button>
+              <button class="event-option" data-event="Housewarming"><span>⌂</span>Housewarming</button>
+              <button class="event-option" data-event="Corporate event"><span>▦</span>Corporate</button>
+              <button class="event-option" data-event="Family gathering"><span>❋</span>Family</button>
+            </div>
+          </div>
+          <div class="step-block">
+            <div class="step-title"><span>02</span><div><h3>How many guests?</h3><p>Choose a guest count or enter your own.</p></div></div>
+            <div class="guest-row">
+              <div class="guest-presets" id="guestPresets">
+                <button data-guests="25">25</button><button data-guests="50" class="selected">50</button><button data-guests="100">100</button><button data-guests="200">200</button><button data-guests="300">300</button><button data-guests="500">500</button>
+              </div>
+              <label class="field-label">Custom PAX<input id="guestCount" type="number" min="1" max="5000" value="50"></label>
+            </div>
+          </div>
+          <div class="step-block">
+            <div class="step-title"><span>03</span><div><h3>Choose your favourites</h3><p>Tap a dish to add it to your menu. Prices are estimates per person.</p></div></div>
+            <div class="builder-filters" id="builderFilters"></div>
+            <div class="builder-dishes" id="builderDishes"></div>
+          </div>
+          <div class="step-block">
+            <div class="step-title"><span>04</span><div><h3>Make it yours</h3><p>Choose a serving style and share your event details.</p></div></div>
+            <div class="serving-options">
+              <label class="radio-card"><input type="radio" name="serving" value="Buffet" checked><span><b>Buffet service</b><small>Guests serve themselves</small></span></label>
+              <label class="radio-card"><input type="radio" name="serving" value="Plated service"><span><b>Plated service</b><small>Served individually</small></span></label>
+              <label class="radio-card"><input type="radio" name="serving" value="Live counters"><span><b>Live counters</b><small>Freshly prepared stations</small></span></label>
+            </div>
+            <div class="event-fields">
+              <label class="field-label">Event date<input type="date" id="eventDate"></label>
+              <label class="field-label">Event location<input type="text" id="eventLocation" placeholder="City / venue"></label>
+              <label class="field-label full-field">Special requirements<textarea id="specialNotes" rows="3" placeholder="Dietary needs, Jain food, live counters, timing..."></textarea></label>
+            </div>
+          </div>
+        </div>
+        <aside class="estimate-card">
+          <div class="estimate-heading"><span>YOUR EVENT SUMMARY</span><span class="spark">✳</span></div>
+          <h3>Your feast,<br><em>at a glance.</em></h3>
+          <div class="summary-line"><span>Occasion</span><b id="summaryEvent">Wedding</b></div>
+          <div class="summary-line"><span>Guest count</span><b><span id="summaryGuests">50</span> guests</b></div>
+          <div class="summary-line"><span>Serving style</span><b id="summaryServing">Buffet</b></div>
+          <div class="summary-dishes"><div class="summary-label">SELECTED DISHES <span id="dishCount">0</span></div><div id="selectedDishes"><p class="empty-summary">Your menu is waiting to be created.</p></div></div>
+          <div class="estimate-total"><span>ESTIMATED TOTAL</span><strong id="estimatedTotal">₹0</strong><small id="perPerson">Choose dishes to see your estimate</small></div>
+          <button class="btn btn-gold full-btn" id="sendEnquiry">Send my enquiry <span>↗</span></button>
+          <p class="estimate-disclaimer">A planning estimate, not a final quote. We'll confirm availability and pricing with you.</p>
+          <button class="clear-btn" id="clearMenu">Clear selected dishes</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="packages-section section-pad" id="packages">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE HELP GETTING STARTED</p><h2>Find your kind of <em>feast.</em></h2></div>
+        <p class="body-copy heading-copy">Choose a starting point. You can customise every package to suit your guest list and occasion.</p>
+      </div>
+      <div class="package-grid">
+        <article class="package-card"><div class="package-number">01 / SIMPLE & LOVELY</div><h3>Budget</h3><p>All the essentials for a warm, welcoming gathering.</p><div class="package-price">₹399 <small>/ person*</small></div><ul><li>2 starters</li><li>1 biryani or rice</li><li>2 main course dishes</li><li>Indian breads & dessert</li></ul><button class="btn btn-outline package-select" data-package="Budget">Choose this package <span>→</span></button></article>
+        <article class="package-card featured"><div class="package-ribbon">MOST POPULAR</div><div class="package-number">02 / THE CROWD FAVOURITE</div><h3>Standard</h3><p>A generous spread with something for everyone.</p><div class="package-price">₹599 <small>/ person*</small></div><ul><li>3 starters</li><li>1 biryani + 1 pulao</li><li>3 main course dishes</li><li>Breads, dessert & beverage</li></ul><button class="btn btn-gold package-select" data-package="Standard">Choose this package <span>→</span></button></article>
+        <article class="package-card"><div class="package-number">03 / A LITTLE EXTRA</div><h3>Premium</h3><p>For celebrations that call for a truly special table.</p><div class="package-price">₹849 <small>/ person*</small></div><ul><li>4 starters</li><li>2 biryani / rice options</li><li>4 main course dishes</li><li>Live counter, desserts & drinks</li></ul><button class="btn btn-outline package-select" data-package="Premium">Choose this package <span>→</span></button></article>
+        <article class="package-card"><div class="package-number">04 / THE GRAND AFFAIR</div><h3>Royal</h3><p>A lavish experience with thoughtful details throughout.</p><div class="package-price">₹1,199 <small>/ person*</small></div><ul><li>5 starters</li><li>Signature biryani selection</li><li>5 main course dishes</li><li>Live counters, sweets & mocktails</li></ul><button class="btn btn-outline package-select" data-package="Royal">Choose this package <span>→</span></button></article>
+      </div>
+      <p class="package-footnote">*Illustrative starting prices only. Final pricing depends on menu, guest count, location and service requirements.</p>
+    </section>
+
+    <section class="testimonial-section">
+      <div class="testimonial-image"></div><div class="testimonial-copy"><p class="eyebrow light">KIND WORDS, FULL HEARTS</p><div class="quote-mark">“</div><blockquote>Good food has a way of making a beautiful day feel unforgettable. That's exactly what we want every table to feel like.</blockquote><span class="quote-caption">THE SAFFRON & SAGE PROMISE</span></div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-copy"><p class="eyebrow">LET'S MAKE SOMETHING DELICIOUS</p><h2>Tell us what<br>you're <em>celebrating.</em></h2><p class="body-copy">Share a few details and our team will get back to you to plan the perfect spread.</p>
+        <div class="contact-detail"><span>✳</span><div><small>CALL US</small><b id="displayPhone">+91 90000 00000</b></div></div>
+        <div class="contact-detail"><span>✉</span><div><small>WRITE TO US</small><b id="displayEmail">hello@saffronandsage.in</b></div></div>
+        <div class="contact-detail"><span>⌖</span><div><small>WHERE WE SERVE</small><b>Hyderabad & nearby locations</b></div></div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Start a conversation</h3><p>We'll take it from here.</p>
+        <div class="form-row"><label class="field-label">Your name<input id="contactName" required placeholder="Full name"></label><label class="field-label">Phone number<input id="contactPhone" required type="tel" pattern="[0-9+() -]{8,18}" placeholder="+91"></label></div>
+        <label class="field-label">Email address<input id="contactEmail" type="email" placeholder="you@example.com"></label>
+        <label class="field-label">What are you planning?<select id="contactEvent"><option>Wedding</option><option>Engagement</option><option>Birthday</option><option>Housewarming</option><option>Corporate event</option><option>Family gathering</option><option>Other</option></select></label>
+        <label class="field-label">Tell us a little more<textarea id="contactMessage" rows="3" placeholder="Date, guest count, location..."></textarea></label>
+        <button class="btn btn-dark full-btn" type="submit">Send enquiry <span>↗</span></button>
+        <p class="form-note" id="contactFeedback" aria-live="polite">Your enquiry will open in WhatsApp for you to send.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">A<span>✳</span></span><span class="brand-name">AURA FEAST<small>INDIAN CATERING</small></span></a>
+    <p>Made for gathering. Remembered for flavour.</p>
+    <div class="footer-links"><a href="#menu">Menu</a><a href="#builder">Build a menu</a><a href="#packages">Packages</a><a href="#contact">Enquire</a></div>
+    <small>© <span id="year"></span> AURA FEAST. All rights reserved.</small>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
